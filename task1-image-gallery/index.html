@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Image Gallery</h1>
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="city">City</button>
+            <button class="filter-btn" data-filter="animals">Animals</button>
+        </div>
+        <div class="gallery">
+            <div class="image-container" data-category="nature">
+                <img src="https://images.pexels.com/photos/2014422/pexels-photo-2014422.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750" alt="Beautiful Forest">
+                <div class="overlay">Mystical Forest</div>
+            </div>
+            <div class="image-container" data-category="city">
+                <img src="https://images.pexels.com/photos/1519088/pexels-photo-1519088.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750" alt="City Nightscape">
+                <div class="overlay">City Lights</div>
+            </div>
+            <div class="image-container" data-category="animals">
+                <img src="https://images.pexels.com/photos/145939/pexels-photo-145939.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750" alt="Majestic Lion">
+                <div class="overlay">King of the Jungle</div>
+            </div>
+            <div class="image-container" data-category="nature">
+                <img src="https://images.pexels.com/photos/1261728/pexels-photo-1261728.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750" alt="Mountain Lake">
+                <div class="overlay">Alpine Serenity</div>
+            </div>
+            <div class="image-container" data-category="city">
+                <img src="https://images.pexels.com/photos/3052361/pexels-photo-3052361.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750" alt="Modern Architecture">
+                <div class="overlay">Urban Architecture</div>
+            </div>
+            <div class="image-container" data-category="animals">
+                <img src="https://images.pexels.com/photos/2295744/pexels-photo-2295744.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750" alt="Arctic Fox">
+                <div class="overlay">Arctic Fox</div>
+            </div>
+            <div class="image-container" data-category="nature">
+                <img src="https://images.pexels.com/photos/1761279/pexels-photo-1761279.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750" alt="Tropical Beach">
+                <div class="overlay">Paradise Beach</div>
+            </div>
+            <div class="image-container" data-category="city">
+                <img src="https://images.pexels.com/photos/1538177/pexels-photo-1538177.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750" alt="Tokyo Street">
+                <div class="overlay">Tokyo Nights</div>
+            </div>
+            <div class="image-container" data-category="animals">
+                <img src="https://images.pexels.com/photos/247376/pexels-photo-247376.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750" alt="Colorful Macaw">
+                <div class="overlay">Tropical Macaw</div>
+            </div>
+        </div>
+        <div class="lightbox">
+            <span class="close">&times;</span>
+            <img src="" alt="Lightbox Image" class="lightbox-img">
+            <button class="prev">&#10094;</button>
+            <button class="next">&#10095;</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
